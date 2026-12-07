@@ -1,0 +1,7 @@
+# Full CLIP + CNN + MoE model training (GPU recommended). Install AFTER requirements.txt.
+# CUDA 12.1 wheels: pip install torch==2.4.1 torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.4.1
+torchvision==0.19.1
+open_clip_torch==2.26.1
+h5py==3.12.1
+tqdm==4.67.1

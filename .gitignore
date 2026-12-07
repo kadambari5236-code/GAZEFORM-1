@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.env
+config/.secret_key
+database/*.db
+logs/*.log
+reports/generated/*
+datasets/gazesim/*.npz
+datasets/custom/
+checkpoints/adapters/
+checkpoints/*_optim.npz
+checkpoints/face_landmarker.task

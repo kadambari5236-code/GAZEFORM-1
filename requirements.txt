@@ -1,0 +1,17 @@
+# GazeFormer-MOE runtime (Windows 10/11, Python 3.10, CPU). Install: pip install -r requirements.txt
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+python-multipart==0.0.20
+PyJWT==2.10.1
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.14
+reportlab==4.2.5
+matplotlib==3.9.4
+onnxruntime==1.20.1
+psutil==6.1.1
+requests==2.32.3
+# optional PostgreSQL driver: psycopg[binary]==3.2.3
+# tests
+pytest==8.3.4
